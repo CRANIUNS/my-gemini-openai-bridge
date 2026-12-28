@@ -1,0 +1,4 @@
+interface:
+  display_name: "MV3 Native Host Doctor"
+  short_description: "Diagnostica extensoes MV3 + Native Messaging, proxy loopback, AppImage e /health"
+  default_prompt: "Rode o diagnostico mv3-native-host-doctor neste projeto"

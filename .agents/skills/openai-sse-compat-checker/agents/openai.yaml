@@ -1,0 +1,4 @@
+interface:
+  display_name: "OpenAI SSE & Tool-Shim Checker"
+  short_description: "Valida contratos OpenAI HTTP/SSE, tool_calls, response_format e edge cases de streaming"
+  default_prompt: "Valide este servidor OpenAI-compatible local com check_sse_contract.js"

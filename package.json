@@ -1,0 +1,16 @@
+{
+  "name": "gemini-openai-bridge",
+  "version": "0.3.0",
+  "private": true,
+  "type": "commonjs",
+  "license": "MIT",
+  "description": "Expose a signed-in Gemini web session as a local OpenAI-compatible API (MV3 extension + native messaging host)",
+  "scripts": {
+    "test": "node --test tests/*.test.js",
+    "install-host": "node native-host/install.js",
+    "smoke": "sh tools/smoke.sh"
+  },
+  "engines": {
+    "node": ">=18.17"
+  }
+}

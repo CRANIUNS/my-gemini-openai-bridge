@@ -1,0 +1,26 @@
+node_modules/
+*.log
+host.log*
+native-host/run-host.sh
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Captures, databases & local artifacts
+*.har
+*.cap*.json
+*.db
+*.sqlite*
+backups/
+*.local
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
